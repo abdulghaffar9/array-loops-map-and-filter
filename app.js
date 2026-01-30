@@ -287,6 +287,7 @@
 
 
 // 1. Print only the names of all students.
+
 // const students = [
 // { name: "Aman", age: 20 },
 // { name: "Sara", age: 22 },
@@ -299,6 +300,18 @@
 // { name: "Arjun", age: 19 },
 // { name: "Kavya", age: 21 }
 // ];
+
+// //Solution
+// let studentNames = students.filter(function(student){
+//     return student.name;
+// }).map(function(student){
+//     return student.name;
+// });
+
+// console.log(studentNames);
+
+
+
 
 // 2. Calculate the total price of all products.
 // const products = [
