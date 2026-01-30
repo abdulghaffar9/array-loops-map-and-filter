@@ -328,6 +328,21 @@
 // { title: "Speaker", price: 3200 }
 // ];
 
+// //Solution
+
+// let totalPrice = products.filter(function(product){
+//     return product.price;
+// }).map(function(product){
+//     return product.price ;
+// }).reduce(function(acc,cval){
+//     return acc + cval;
+// });
+
+// console.log(totalPrice);
+
+
+
+
 // 3. Print names of employees whose salary is above
 // 50,000.
 // const employees = [
